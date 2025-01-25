@@ -44,8 +44,7 @@ The Student Management System is a web-based application built with Express.js t
 
 1. **Clone Repository**
    ```bash
-   git clone [repository-url]
-   cd student-management-system
+   git clone [https://github.com/NathanCarr10/Data-Centric-Project-2024]
    ```
 
 2. **Configure Databases**
